@@ -6,7 +6,7 @@ export default function AboutSection({
     <section id="about" className="about-section">
       <div className="section-content">
         <p className="section-label">
-          B.Tech Sophomore at IIITD | Always Learning, Always Building
+          B.Tech Junior at IIITD | Always Learning, Always Building
         </p>
 
         <h2>{title}</h2>
