@@ -1,7 +1,14 @@
 import { useRef, useEffect } from "react";
 
 const projects = [
-  
+  {
+    title: "S.T.R.A.N.G.E. - Autonomous Desktop Agent",
+    stack: "Node.js • C# • Local LLM/VLM • Win32/UIA",
+    description:
+      "Local-first Windows autonomous desktop assistant combining Ollama LLMs/VLMs with a native C# Win32, UI Automation, and WinRT OCR engine for batched multi-step UI execution.",
+    github: "https://github.com/Mayankrana11/S.T.R.A.N.G.E",
+  },
+
   {
     title: "IC (I See) Anomaly Detector",
     stack: "LocalLLM • Computer Vision • Js • Python",
