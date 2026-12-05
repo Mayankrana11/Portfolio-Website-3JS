@@ -1,11 +1,12 @@
 import { useRef, useEffect } from "react";
 
 const projects = [
+  
   {
     title: "IC (I See) Anomaly Detector",
     stack: "LocalLLM • Computer Vision • Js • Python",
     description:
-      "Advanced anomaly detection platform with intelligent monitoring pipelines and immersive visual analytics.",
+    "Advanced anomaly detection platform with intelligent monitoring pipelines and immersive visual analytics.",
     github: "https://github.com/Mayankrana11/IC-ANOMALY_DETECTOR.git",
     live: "https://sentry-vision.netlify.app/",
   },
@@ -14,11 +15,27 @@ const projects = [
     title: "SwiftRide - Ride Hailing Management System",
     stack: "React • Node.js • PostgreSQL",
     description:
-      "Full-stack ride hailing ecosystem featuring account management, booking flows and scalable backend services.",
+    "Full-stack ride hailing ecosystem featuring account management, booking flows and scalable backend services.",
     github: "https://github.com/Mayankrana11/DBMS-project.git",
     live: "https://ride-management.netlify.app/",
   },
-
+  {
+    title: "V-Morph - Real-Time AI Voice Changer",
+    stack: "C++20 • ONNX Runtime • WASAPI • DSP",
+    description:
+      "Ultra-low-latency (<30ms) real-time offline AI voice changer for Windows built with lock-free SPSC audio buffers, WASAPI exclusive mode, DSP effects, and streaming ONNX Runtime inference.",
+    github: "https://github.com/Mayankrana11/V-Morph.git",
+  },
+  {
+    title: "CUDA cuFFT - GPU Accelerated Spectral Engine",
+    stack: "CUDA C++ • cuFFT • GPU Computing • Python",
+    description:
+      "Multi-stream GPU STFT and spectral noise reduction pipeline using batched cuFFT and asynchronous CUDA streams, achieving 3.47x speedup with an interactive spectrogram visualizer.",
+    github:
+      "https://github.com/Mayankrana11/cuda-cufft-gpu-accelerated-spectral-engine.git",
+    live: "https://mayankrana11.github.io/cuda-cufft-gpu-accelerated-spectral-engine/",
+  },
+  
   {
     title: "ManasAi - AI Powered Medical Health Assistant",
     stack: "Llama Local LLM • Firebase • React",
@@ -35,6 +52,14 @@ const projects = [
       "Modern restaurant ordering ecosystem with immersive UI, checkout flows, and live order management.",
     github: "https://github.com/Mayankrana11/Restaurant-POS-System.git",
     live: "https://haru-no-yorokobi.netlify.app/",
+  },
+  {
+    title: "Shinsou Chess",
+    stack: "C/C++ • React • Chess Engine • UI/UX",
+    description:
+      "Interactive cinematic chess platform with move highlighting, smooth gameplay, and modern visuals.",
+    github: "https://github.com/Mayankrana11/shinsou-chess.git",
+    live: "https://shinsou-chess.netlify.app/",
   },
 
   {
@@ -53,14 +78,6 @@ const projects = [
     github: "https://github.com/Mayankrana11/University-ERP.git",
   },
 
-  {
-    title: "Shinsou Chess",
-    stack: "C/C++ • React • Chess Engine • UI/UX",
-    description:
-      "Interactive cinematic chess platform with move highlighting, smooth gameplay, and modern visuals.",
-    github: "https://github.com/Mayankrana11/shinsou-chess.git",
-    live: "https://shinshou-chess-engine.netlify.app/",
-  },
 
   {
     title: "RV32I-Emulation-Suite",
